@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "daytx-code-mcp": {
+      "type": "streamableHttp",
+      "url": "https://testing.daytx.cn/code/mcp",
+      "headers": {
+        "Authorization": "Bearer 23be8fb5366e7e15bc88b9ca892376c4b9090196a0981a7470588bb6dfc3e021"
+      },
+      "timeout": 60000,
+      "description": "永升生产代码只读查询 MCP（GitLab 生产分支代码实时只读，白名单项目）"
+    },
+    "ysservice-doris-mcp": {
+      "type": "streamableHttp",
+      "url": "https://data.ysservice.com.cn/doris-mcp/mcp?token=jPLDXFQUu2lW1L8z2lw9xAlQVQufXeoroFwzNIkF8Ak",
+      "timeout": 60000,
+      "description": "数据湖 Doris 数据库查询 MCP（SIT 环境）"
+    },
+    "it-ticket-db": {
+      "type": "streamableHttp",
+      "url": "http://10.196.17.128:8080/mcp",
+      "headers": {
+        "Authorization": "Bearer 35414c9bd184f3c0d96853080ffef35b9bbea061bc344d8a1f427f76be52e192"
+      },
+      "timeout": 60000,
+      "description": "IT报事系统 MCP"
+    }
+  }
+}
